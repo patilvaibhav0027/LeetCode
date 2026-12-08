@@ -1,4 +1,4 @@
-# [231. Power of Two](https://leetcode.com/problems/power-of-two/submissions/2212215993/)
+# [231. Power of Two](https://leetcode.com/problems/power-of-two/submissions/2212218819/)
 
 ![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=flat-square)
 ![Language: python3](https://img.shields.io/badge/Language-python3-blue?style=flat-square)
