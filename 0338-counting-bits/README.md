@@ -1,4 +1,4 @@
-# [338. Counting Bits](https://leetcode.com/problems/counting-bits/submissions/2219699859/)
+# [338. Counting Bits](https://leetcode.com/problems/counting-bits/submissions/2219710818/)
 
 ![Difficulty: Easy](https://img.shields.io/badge/Difficulty-Easy-brightgreen?style=flat-square)
 ![Language: python3](https://img.shields.io/badge/Language-python3-blue?style=flat-square)
